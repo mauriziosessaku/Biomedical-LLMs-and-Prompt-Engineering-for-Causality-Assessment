@@ -35,6 +35,43 @@ Key outcomes of the project include:
 
 ---
 
+## 📊 Results (High-Level Summary)
+
+Key findings from the evaluation of 150 real-world ICSRs are summarized below.
+
+### 🔹 Overall Performance
+- Biomedical literature–trained LLMs outperformed general-purpose models in individual-level causality assessment.
+- The best-performing configuration combined:
+  - **Medicine LLaMA3 8B**
+  - **Chain-of-Thought prompting**
+  - **Naranjo algorithm**
+- This setup achieved approximately **60–65% agreement** with human expert assessors on final causality classification.
+
+### 🔹 Algorithm Matters More Than Prompting
+- **Naranjo-based assessments** consistently showed moderate agreement with human experts.
+- **WHO–UMC–based configurations** demonstrated substantially lower adherence to final causality classification (≈20–25%), despite acceptable performance on isolated questions.
+- This indicates that **structured, item-based causality tools are better aligned with current LLM reasoning capabilities**.
+
+### 🔹 Question-Level Weaknesses
+Across all Naranjo-based configurations, the lowest agreement was observed for:
+- **Q1** – Prior conclusive reports / SmPC listing  
+- **Q2** – Temporal relationship  
+- **Q5** – Alternative causes  
+- **Q10** – Objective clinical evidence  
+
+These questions require temporal reconstruction, evidentiary weighting, and differentiation between narrative and verified clinical data — reasoning steps that remain challenging for current LLMs.
+
+### 🔹 Error Patterns
+Common and recurring error types included:
+- Prompt echoing (syntactic mirroring of instructions)
+- Lack of explicit justification for categorical answers
+- Overconfidence in the presence of missing or ambiguous data
+- Instruction drift in multi-step prompts
+
+> 📌 **Note:** Detailed quantitative results, statistical analyses, confusion matrices, and error taxonomies are reported in the accompanying manuscript.
+
+---
+
 ## 🧪 Conclusions
 Biomedical literature–trained LLMs show **substantially improved performance** compared with general-purpose models in ICSR causality assessment. However, current models remain **unsuitable for autonomous decision-making** due to limitations in:
 
@@ -46,50 +83,42 @@ These findings support the use of LLMs as **human-in-the-loop decision-support t
 
 ---
 
-## ⚠️ Limitations
-- Off-the-shelf model configurations (no hyperparameter optimization)
-- Frozen knowledge cutoffs in biomedical LLMs
-- Inherent incompleteness and noise in spontaneous reporting databases
-- Narrative-based causality frameworks pose challenges for machine reasoning
-
----
-
 ## 🗂 Repository Structure
 The repository is organized as follows:
+```bash
 ├── data/
-│   ├── raw/            # Original FAERS / VAERS-derived datasets (where permitted)
-│   ├── processed/      # Structured and preprocessed case-level inputs
-│   └── metadata/       # Data dictionaries and variable documentation
+│   ├── raw/            # Original FAERS- and VAERS-cases
+│   └── metadata/       # Expert assessment (Gold Standard)
 │
 ├── software/
-│   ├── prompts/        # Prompt templates (CoT, Decomposition, etc.)
-│   ├── models/         # Model configuration and inference settings
-│   ├── pipelines/     # Case processing and LLM assessment scripts
-│   └── analysis/      # Statistical analysis and evaluation code
+│   ├── prompts/        # Prompts (CoT, Decomposition, etc.)
+│   └── analysis/       # Statistical analysis and evaluation code
 │
 ├── output/
 │   ├── results/        # Agreement metrics and performance summaries
 │   ├── figures/        # Plots and visualizations
 │   └── logs/           # Model outputs and execution logs
+├── README.md           # This file
+```
 
-> 🔒 **Data note:** Due to data protection and regulatory constraints, raw ICSRs may not be fully shareable. Where applicable, processed representations or synthetic examples are provided.
+> 🔒 **Data note:** Due to data protection and regulatory constraints, raw ICSRs may not be fully shareable.
 
 ---
 
-## 🔁 Reproducibility & Transparency
-- All prompts and model configurations are documented
-- Analysis scripts enable replication of reported metrics
-- Outputs are retained in machine-readable formats to support auditability
+## 👥 Contributors
+
+- Maria Antonietta Barbieri (PhD, Dept. of Clinical and Experimental Medicine, University of Messina, Messina, Italy)
+- Despoina Georgia Papoutsi (Master's Student, Dept. of Drug Design and Pharmacology (ILF), University of Copenhagen)
+- Nicole Heckmann (Master's Student, Dept. of Drug Design and Pharmacology (ILF), University of Copenhagen)
+- Lars Melskens (Vice Precident, Safety Operations, Novo Nordisk)
+- Simon Ørum Schmidt (Senior Director, Safety Operations, Novo Nordisk)
+- Søren Norlin Mølgaard (Specialist, Clinical Adjudication Management, Novo Nordisk)
+- Maurizio Sessa (Advisor and Coordinator, Dept. of Drug Design and Pharmacology (ILF), University of Copenhagen)
 
 ---
 
 ## 📚 Citation
 If you use this repository or its materials in academic work, please cite:
-
-### Plain text
-Barbieri MA, Papoutsi DG, Heckmann NS, Mølgaard SN, Schmidt SØ, Melskens L, Sessa M.  
-*Leveraging Biomedical Literature-trained Large Language Models and Prompt Engineering for Causality Assessment of Individual Case Safety Reports in Pharmacovigilance.*
-
 ### BibTeX
 ```bibtex
 @article{Barbieri2025LLMCausality,
