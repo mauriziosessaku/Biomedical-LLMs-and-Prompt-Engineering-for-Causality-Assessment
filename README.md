@@ -22,16 +22,9 @@ This project aims to evaluate whether **biomedical literature–trained LLMs** c
 **Dataset:** 150 real-world ICSRs (FAERS & VAERS)
 
 ### 🔹 Overall Performance
-- Biomedical LLMs outperformed general-purpose models
-- Best-performing configuration:
-<details>
-<summary><strong>Best-performing configuration</strong></summary>
-
-- Medicine LLaMA3 8B  
-- Chain-of-Thought prompting  
-- Naranjo algorithm  
-
-</details>
+- Biomedical LLMs outperformed general-purpose models from previous study by Abate et al, 2024.
+> 🏆 **Best-performing configuration**  
+> **Medicine LLaMA3 8B** · **Chain-of-Thought prompting** · **Naranjo algorithm**
 - Achieved **~60–65% agreement** with expert human assessors on final causality classification
 
 ### 🔹 Algorithm Compatibility
@@ -41,10 +34,10 @@ This project aims to evaluate whether **biomedical literature–trained LLMs** c
 
 ### 🔹 Persistent Weak Points
 Lowest agreement across all models:
-- **Q1** – Prior conclusive reports / SmPC listing
-- **Q2** – Temporal relationship
-- **Q5** – Alternative causes
-- **Q10** – Objective clinical evidence
+- **Q1** → Prior conclusive reports (SmPC listing)
+- **Q2** → Temporal relationship
+- **Q5** → Alternative causes
+- **Q10** → Objective clinical evidence
 
 These require evidentiary weighting and temporal reconstruction that remain challenging for LLMs.
 
@@ -85,8 +78,6 @@ The repository is organized as follows:
 │   └── logs/           # Model outputs and execution logs
 ├── README.md           # This file
 ```
-
-> 🔒 **Data note:** Due to data protection and regulatory constraints, raw ICSRs may not be fully shareable.
 
 ---
 
