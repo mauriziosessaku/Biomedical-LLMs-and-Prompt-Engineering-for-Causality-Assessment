@@ -65,18 +65,19 @@ These findings support the use of LLMs as **human-in-the-loop decision-support t
 The repository is organized as follows:
 ```bash
 ├── data/
-│   ├── raw/            # Original FAERS- and VAERS-cases
-│   └── metadata/       # Expert assessment (Gold Standard)
+│   ├── raw/                 # Original FAERS- and VAERS-cases
+│   └── gold standard/       # Expert assessment (Gold Standard)
 │
 ├── software/
-│   ├── prompts/        # Prompts (CoT, Decomposition, etc.)
-│   └── analysis/       # Statistical analysis and evaluation code
+│   ├── case extraction/     # Scripts for FAERS and VAERS case extraction
+│   ├── prompts/             # Prompts (CoT, Decomposition, etc.)
+│   └── data analysis/       # Statistical analysis and evaluation code
 │
 ├── output/
-│   ├── results/        # Agreement metrics and performance summaries
-│   ├── figures/        # Plots and visualizations
-│   └── logs/           # Model outputs and execution logs
-├── README.md           # This file
+│   ├── results/             # Agreement metrics and performance summaries
+│   ├── figures/             # Plots and visualizations
+│   └── logs/                # Model outputs and execution logs
+├── README.md                # This file
 ```
 
 ---
