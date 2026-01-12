@@ -1,11 +1,8 @@
 # 🧠 Leveraging Biomedical Literature-trained Large Language Models and Prompt Engineering for Causality Assessment of Individual Case Safety Reports in Pharmacovigilance 
 
-
-> **Using real-world ICSRs**
-
 ---
 
-## 📌 Abstract
+## 📌 Background
 The rapid growth in **Individual Case Safety Reports (ICSRs)** submitted to spontaneous reporting systems such as FAERS and VAERS is placing increasing strain on pharmacovigilance workflows, particularly for **individual-level causality assessment**.
 
 This project evaluates whether **biomedical literature–trained large language models (LLMs)**, combined with structured **prompt engineering strategies**, can support causality assessment using established frameworks (Naranjo and WHO–UMC). Model outputs are systematically compared with expert human assessments using agreement metrics, performance measures, and qualitative error analysis.
@@ -27,9 +24,14 @@ This project aims to evaluate whether **biomedical literature–trained LLMs** c
 ### 🔹 Overall Performance
 - Biomedical LLMs outperformed general-purpose models
 - Best-performing configuration:
-  - **Medicine LLaMA3 8B**
-  - **Chain-of-Thought prompting**
-  - **Naranjo algorithm**
+<details>
+<summary><strong>Best-performing configuration</strong></summary>
+
+- Medicine LLaMA3 8B  
+- Chain-of-Thought prompting  
+- Naranjo algorithm  
+
+</details>
 - Achieved **~60–65% agreement** with expert human assessors on final causality classification
 
 ### 🔹 Algorithm Compatibility
