@@ -69,7 +69,7 @@ The repository is organized as follows:
 │   └── gold standard/       # Expert assessment (Gold Standard)
 │
 ├── software/
-│   ├── case extraction/     # Scripts for FAERS and VAERS case extraction
+│   ├── ICSR extraction/     # Scripts for FAERS and VAERS case extraction
 │   ├── prompts/             # Prompts (CoT, Decomposition, etc.)
 │   └── data analysis/       # Statistical analysis and evaluation code
 │
