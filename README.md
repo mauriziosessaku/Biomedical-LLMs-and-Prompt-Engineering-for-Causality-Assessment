@@ -102,6 +102,6 @@ If you use this repository or its materials in academic work, please cite:
 @article{Heckmann2025LLMCausality,
   title   = {Biomedical Large Language Models and Prompt Engineering for Causality Assessment of Individual Case Safety Reports in Pharmacovigilance},
   author  = {Heckmann, Nicole Sonne and Papoutsi, Despoina Georgia and Barbieri, Maria Antonietta and Battini, Vera and Mølgaard, Søren Norlin and Schmidt, Simon Ørum and Melskens, Lars and Sessa, Maurizio},
-  year    = {2025},
+  year    = {2026},
   journal = {Manuscript under review}
 }
