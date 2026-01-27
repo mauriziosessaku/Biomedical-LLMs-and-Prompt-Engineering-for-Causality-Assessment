@@ -84,12 +84,13 @@ The repository is organized as follows:
 
 ## 👥 Contributors
 
-- Maria Antonietta Barbieri (PhD, Dept. of Clinical and Experimental Medicine, University of Messina, Messina, Italy)
-- Despoina Georgia Papoutsi (Master's Student, Dept. of Drug Design and Pharmacology (ILF), University of Copenhagen)
 - Nicole Heckmann (Master's Student, Dept. of Drug Design and Pharmacology (ILF), University of Copenhagen)
-- Lars Melskens (Vice Precident, Safety Operations, Novo Nordisk)
+- Despoina Georgia Papoutsi (Master's Student, Dept. of Drug Design and Pharmacology (ILF), University of Copenhagen)
+- Maria Antonietta Barbieri (Assistant Proffessor, Dept. of Clinical and Experimental Medicine, University of Messina, Messina, Italy)
+- Vera Battini (Assistant Proffessor, Dept. of Biomedical and Clinical Sciences (DIBIC), Università degli Studi di Milano, Milan, Italy)
+- Søren Norlin Mølgaard (Advisor Specialist, Safety Operations, Novo Nordisk)
 - Simon Ørum Schmidt (Senior Director, Safety Operations, Novo Nordisk)
-- Søren Norlin Mølgaard (Specialist, Clinical Adjudication Management, Novo Nordisk)
+- Lars Melskens (Vice Precident, Safety Operations, Novo Nordisk)
 - Maurizio Sessa (Advisor and Coordinator, Dept. of Drug Design and Pharmacology (ILF), University of Copenhagen)
 
 ---
@@ -98,9 +99,9 @@ The repository is organized as follows:
 If you use this repository or its materials in academic work, please cite:
 ### BibTeX
 ```bibtex
-@article{Barbieri2025LLMCausality,
-  title   = {Leveraging Biomedical Literature-trained Large Language Models and Prompt Engineering for Causality Assessment of Individual Case Safety Reports in Pharmacovigilance},
-  author  = {Barbieri, Maria Antonietta and Papoutsi, Despoina Georgia and Heckmann, Nicole Sonne and Mølgaard, Søren Norlin and Schmidt, Simon Ørum and Melskens, Lars and Sessa, Maurizio},
+@article{Heckmann2025LLMCausality,
+  title   = {Biomedical Large Language Models and Prompt Engineering for Causality Assessment of Individual Case Safety Reports in Pharmacovigilance},
+  author  = {Heckmann, Nicole Sonne and Papoutsi, Despoina Georgia and Barbieri, Maria Antonietta and Battini, Vera and Mølgaard, Søren Norlin and Schmidt, Simon Ørum and Melskens, Lars and Sessa, Maurizio},
   year    = {2025},
   journal = {Manuscript under review}
 }
